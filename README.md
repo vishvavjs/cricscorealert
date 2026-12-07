@@ -21,9 +21,8 @@ pip install plyer requests lxml beautifulsoup4
 python cricketfication_v2.py
 ```
 
-### **3. Simply Double Click [Cricketification.exe](https://github.com/cu-sanjay/cricket-live-score/releases/download/Windows/CricketFication.exe) and Run.**
 
-## How It Works
+## 3. How It Works
 
 * The script **fetches live cricket scores** from Cricbuzz.
 * It then **displays the latest score (TOP Match)** using **Windows notifications**.
